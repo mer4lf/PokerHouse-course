@@ -18,3 +18,8 @@ cac,6000,RUB/club,assumption
 onboarding,3000,RUB/club,assumption
 lifetime,12,months,assumption
 admin_hour,500,RUB/hour,assumption
+buyer_reported_excess_hours,20,hours/month,illustrative assumption not observed loss
+buyer_prevention_fraction,0.5,fraction,assumption
+buyer_hourly_pay,300,RUB/hour,assumption
+buyer_event_seconds,30,seconds/event,assumption
+buyer_extra_device_cost,0,RUB/month,existing computer assumed
