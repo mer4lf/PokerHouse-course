@@ -1,19 +1,26 @@
-parameter,value,unit,status
-reports,60,reports/month,assumption
+parameter,value,unit,source
+reports_per_day,2,reports/day,author scenario
+days,30,days/month,assumption
+before_minutes,30,minutes/report,author scenario
+after_minutes,5,minutes/report,assumption
+price,5000,RUB/site/month,author price hypothesis
+api_low,1000,RUB/site/month,author budget
+api_base,1500,RUB/site/month,midpoint
+api_high,2000,RUB/site/month,author budget
+manager_hour,700,RUB/hour,assumption
+staff_hour,350,RUB/hour,assumption
+photo_extra_minutes,3,minutes/report,assumption
 retry_fraction,0.2,fraction,assumption
-analyses,72,analyses/month,derived
-input_tokens,12000,billable tokens/analysis including images,assumption
-output_tokens,1500,billable tokens/analysis including reasoning,assumption
-input_rate,1,USD/million tokens,OpenAI Standard short verified 2026-12-16
-output_rate,5,USD/million tokens,OpenAI Standard short verified 2026-12-16
-fx,100,RUB/USD,illustrative not current rate
-analysis_budget,2,RUB/analysis,rounded from 1.95
-subscription,4990,RUB/site/month,assumption
-data,100,RUB/site/month,assumption
-quality_review,600,RUB/site/month,assumption
-infrastructure,400,RUB/site/month,assumption
-support,400,RUB/site/month,assumption
-payment_fee,0.03,fraction,assumption
+data,100,RUB/month,assumption
+quality_review,600,RUB/month,assumption
+infrastructure,400,RUB/month,assumption
+support,400,RUB/month,assumption
+fee,0.03,fraction,assumption
 cac,6000,RUB/site,assumption
 onboarding,3000,RUB/site,assumption
 lifetime,12,months,assumption
+input_rate,1,USD/million,OpenAI verified 2026-12-16
+output_rate,5,USD/million,OpenAI verified 2026-12-16
+fx,100,RUB/USD,illustrative not current
+sample_input_tokens,12000,tokens/analysis,unmeasured example
+sample_output_tokens,1500,tokens/analysis,unmeasured example
