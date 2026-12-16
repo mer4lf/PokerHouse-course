@@ -1,25 +1,19 @@
 parameter,value,unit,status
-base_price,4900,RUB/club/month,assumption
-module_price,1500,RUB/club/month,assumption
-staff_for_load,3,people,assumption based on reported admin count
-checks_per_day,2,checks/person/day,assumption
-days,30,days/month,assumption
-cpu_seconds_per_check,10,CPU-seconds/check,assumption
-cpu_cost_per_second,0.025,RUB/CPU-second,assumption
-model_data,50,RUB/club/month,assumption
-model_quality_review,250,RUB/club/month,assumption
-model_training,0,RUB,pretrained models
-base_infrastructure,800,RUB/club/month,assumption
-base_support,1200,RUB/club/month,assumption
-base_maintenance,450,RUB/club/month,assumption
-module_support,200,RUB/club/month,assumption
+reports,60,reports/month,assumption
+retry_fraction,0.2,fraction,assumption
+analyses,72,analyses/month,derived
+input_tokens,12000,billable tokens/analysis including images,assumption
+output_tokens,1500,billable tokens/analysis including reasoning,assumption
+input_rate,1,USD/million tokens,OpenAI Standard short verified 2026-12-16
+output_rate,5,USD/million tokens,OpenAI Standard short verified 2026-12-16
+fx,100,RUB/USD,illustrative not current rate
+analysis_budget,2,RUB/analysis,rounded from 1.95
+subscription,4990,RUB/site/month,assumption
+data,100,RUB/site/month,assumption
+quality_review,600,RUB/site/month,assumption
+infrastructure,400,RUB/site/month,assumption
+support,400,RUB/site/month,assumption
 payment_fee,0.03,fraction,assumption
-cac,6000,RUB/club,assumption
-onboarding,3000,RUB/club,assumption
+cac,6000,RUB/site,assumption
+onboarding,3000,RUB/site,assumption
 lifetime,12,months,assumption
-admin_hour,500,RUB/hour,assumption
-buyer_reported_excess_hours,20,hours/month,illustrative assumption not observed loss
-buyer_prevention_fraction,0.5,fraction,assumption
-buyer_hourly_pay,300,RUB/hour,assumption
-buyer_event_seconds,30,seconds/event,assumption
-buyer_extra_device_cost,0,RUB/month,existing computer assumed
