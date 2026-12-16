@@ -4,9 +4,9 @@ days,30,days/month,assumption
 before_minutes,30,minutes/report,author scenario
 after_minutes,5,minutes/report,assumption
 price,5000,RUB/site/month,author price hypothesis
-api_low,1000,RUB/site/month,author budget
-api_base,1500,RUB/site/month,midpoint
-api_high,2000,RUB/site/month,author budget
+api_low,250,RUB/site/month,sensitivity
+api_base,500,RUB/site/month,updated author budget
+api_high,1000,RUB/site/month,sensitivity
 manager_hour,700,RUB/hour,assumption
 staff_hour,350,RUB/hour,assumption
 photo_extra_minutes,3,minutes/report,assumption
@@ -19,8 +19,11 @@ fee,0.03,fraction,assumption
 cac,6000,RUB/site,assumption
 onboarding,3000,RUB/site,assumption
 lifetime,12,months,assumption
-input_rate,1,USD/million,OpenAI verified 2026-12-16
-output_rate,5,USD/million,OpenAI verified 2026-12-16
+input_rate,0.75,USD/million,OpenAI verified 2026-12-16
+output_rate,4.5,USD/million,OpenAI verified 2026-12-16
 fx,100,RUB/USD,illustrative not current
-sample_input_tokens,12000,tokens/analysis,unmeasured example
-sample_output_tokens,1500,tokens/analysis,unmeasured example
+prompt_tokens_per_report,2000,tokens/report,assumption
+output_tokens_per_report,1000,tokens/report,assumption
+photos_per_day_low,10,photos/day,author scenario
+photos_per_day_high,20,photos/day,author scenario
+image_tokens_1024x768,922,tokens/image,model patch calculation
